@@ -1,0 +1,236 @@
+/* ==========================================================
+   Little Steps · Background Organic Gradient Flow (versi sederhana)
+
+   CARA PAKAI
+   Tambahkan di <head>, SETELAH style.css:
+   <link rel="stylesheet" href="../organic-flow.css">
+   Efek muncul di halaman mana pun yang memuat file ini.
+
+   ISI FILE (urut dari atas ke bawah)
+   1. Pengaturan   -> angka dan warna yang boleh kamu ubah
+   2. Aturan umum  -> bentuk dasar semua lapisan
+   3. Empat lapisan -> posisi dan warna tiap lapisan
+   4. Animasi      -> cara tiap lapisan bergerak
+   5. Aksesibilitas -> gerak minimal, kontras tinggi, cetak
+   ========================================================== */
+
+/* ==========================================================
+   1. PENGATURAN: ubah angka di sini saja
+   ========================================================== */
+
+:root {
+    /* Warna (dasar halaman: Warm Ivory #F2EFEA dari style.css) */
+
+    --warna-sage: #DCE6DA;
+    --warna-gold: #F1E2B0;
+
+    /* Pale Gold */
+
+    --warna-blue: #D8DEE8;
+
+    /* Intensitas: 0 = polos, 1 = sedang, 1.2 = lebih pekat */
+
+    --intensitas: 1;
+
+    /* Kepekatan tiap lapisan (0 sampai 1) */
+
+    --pekat-sage-1: 0.95;
+    --pekat-gold: 0.9;
+    --pekat-blue: 0.85;
+    --pekat-sage-2: 0.8;
+
+    /* Ukuran dan kelembutan */
+
+    --ukuran: 64vmax;
+    --blur: 16px;
+
+    /* Gerakan */
+
+    --jarak: 34vmax;
+    --gerak-halus: cubic-bezier(0.37, 0, 0.63, 1);
+
+    /* Durasi tiap lapisan (makin kecil = makin cepat) */
+
+    --durasi-1: 9s;
+    --durasi-2: 10s;
+    --durasi-3: 11s;
+    --durasi-4: 12s;
+}
+
+/* Layar kecil: lebih ringan */
+
+@media (max-width: 699px) {
+    :root {
+        --blur: 12px;
+        --jarak: 20vmax;
+    }
+}
+
+/* ==========================================================
+   2. ATURAN UMUM: berlaku untuk keempat lapisan
+   ========================================================== */
+
+html::before,
+html::after,
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+
+    /* menempel di layar */
+
+    pointer-events: none;
+
+    /* tidak menghalangi klik */
+
+    width: var(--ukuran);
+    height: var(--ukuran);
+    filter: blur(var(--blur));
+    opacity: var(--pekat);
+}
+
+/* ==========================================================
+   3. EMPAT LAPISAN
+   z-index minus = berada di belakang semua konten
+   ========================================================== */
+
+/* Lapisan 1: sage, kanan atas */
+
+html::before {
+    top: -16vmax;
+    right: -12vmax;
+    z-index: -4;
+    --pekat: calc(var(--pekat-sage-1) * var(--intensitas));
+    background: radial-gradient(closest-side, var(--warna-sage) 35%, transparent 100%);
+    animation: gerak-1 var(--durasi-1) var(--gerak-halus) infinite alternate,
+    cahaya calc(var(--durasi-1) + 2s) var(--gerak-halus) infinite alternate;
+}
+
+/* Lapisan 2: pale gold, kanan bawah */
+
+html::after {
+    right: 4vw;
+    bottom: -18vmax;
+    z-index: -3;
+    --pekat: calc(var(--pekat-gold) * var(--intensitas));
+    background: radial-gradient(closest-side, var(--warna-gold) 35%, transparent 100%);
+    animation: gerak-2 var(--durasi-2) var(--gerak-halus) infinite alternate,
+    cahaya calc(var(--durasi-2) + 2s) var(--gerak-halus) infinite alternate;
+}
+
+/* Lapisan 3: biru, atas tengah */
+
+body::before {
+    top: -20vmax;
+    left: 22vw;
+    z-index: -2;
+    --pekat: calc(var(--pekat-blue) * var(--intensitas));
+    background: radial-gradient(closest-side, var(--warna-blue) 35%, transparent 100%);
+    animation: gerak-3 var(--durasi-3) var(--gerak-halus) infinite alternate,
+    cahaya calc(var(--durasi-3) + 1s) var(--gerak-halus) infinite alternate;
+}
+
+/* Lapisan 4: sage, kiri bawah */
+
+body::after {
+    bottom: -22vmax;
+    left: -4vw;
+    z-index: -1;
+    --pekat: calc(var(--pekat-sage-2) * var(--intensitas));
+    background: radial-gradient(closest-side, var(--warna-sage) 35%, transparent 100%);
+    animation: gerak-4 var(--durasi-4) var(--gerak-halus) infinite alternate,
+    cahaya calc(var(--durasi-4) + 3s) var(--gerak-halus) infinite alternate;
+}
+
+/* ==========================================================
+   4. ANIMASI
+   from = posisi awal, to = posisi akhir.
+   "alternate" membuatnya bolak-balik, jadi tidak patah.
+   ========================================================== */
+
+@keyframes gerak-1 {
+    from {
+        transform: translate(0, 0) scale(0.8);
+    }
+
+    to {
+        transform: translate(calc(var(--jarak) * -1), var(--jarak)) scale(1.4);
+    }
+}
+
+@keyframes gerak-2 {
+    from {
+        transform: translate(0, 0) scale(0.8);
+    }
+
+    to {
+        transform: translate(calc(var(--jarak) * -1), calc(var(--jarak) * -1)) scale(1.45);
+    }
+}
+
+@keyframes gerak-3 {
+    from {
+        transform: translate(0, 0) scale(1.4);
+    }
+
+    to {
+        transform: translate(var(--jarak), var(--jarak)) scale(0.7);
+    }
+}
+
+@keyframes gerak-4 {
+    from {
+        transform: translate(0, 0) scale(0.8);
+    }
+
+    to {
+        transform: translate(var(--jarak), calc(var(--jarak) * -1)) scale(1.4);
+    }
+}
+
+/* Cahaya naik-turun pelan (dipakai keempat lapisan) */
+
+@keyframes cahaya {
+    from {
+        opacity: calc(var(--pekat) * 0.35);
+    }
+
+    to {
+        opacity: var(--pekat);
+    }
+}
+
+/* ==========================================================
+   5. AKSESIBILITAS
+   ========================================================== */
+
+/* Pengguna meminta gerak minimal: background diam, warna tetap ada */
+
+@media (prefers-reduced-motion: reduce) {
+    html::before,
+  html::after,
+  body::before,
+  body::after {
+        animation: none !important;
+    }
+}
+
+/* Kontras tinggi dan cetak: background polos */
+
+@media (prefers-contrast: more), print {
+    html::before,
+  html::after,
+  body::before,
+  body::after {
+        display: none;
+    }
+}
+
+/* OPSIONAL: berhenti bergerak saat mengetik (boleh dihapus) */
+
+html:has(input:focus, textarea:focus, select:focus)::before,
+html:has(input:focus, textarea:focus, select:focus)::after,
+body:has(input:focus, textarea:focus, select:focus)::before,
+body:has(input:focus, textarea:focus, select:focus)::after {
+    animation-play-state: paused;
+}
