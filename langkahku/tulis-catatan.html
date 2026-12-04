@@ -1,181 +1,196 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=6">
-  <link rel="stylesheet" href="bg.css">
-  <title>Tulis catatan | Langkahku</title>
-</head>
-<body class="dash">
-  <a class="skip" href="#isi">Lewati ke konten</a>
-  <header>
-    <div class="bar">
-      <a class="brand" href="../index.html">Little Steps</a>
-      <span class="area-tag">Langkahku</span>
-      <nav aria-label="Menu Langkahku">
-        <a href="hari-ini.html"><span class="d">Hari ini</span><span class="m">Hari ini</span></a>
-        <p class="nav-h">Catat dan atur</p>
-        <a href="perasaanku.html" aria-current="page"><span class="d">Perasaanku</span><span class="m">Perasaan</span></a>
-        <a class="sec" href="jadwal.html"><span class="d">Jadwal</span><span class="m">Jadwal</span></a>
-        <a class="sec" href="kebiasaan.html"><span class="d">Kebiasaan</span><span class="m">Kebiasaan</span></a>
-        <p class="nav-h">Rawat diri</p>
-        <a href="tenangkan-diri.html"><span class="d">Tenangkan diri</span><span class="m">Tenang</span></a>
-        <a class="sec" href="refleksi.html"><span class="d">Refleksi</span><span class="m">Refleksi</span></a>
-        <p class="nav-h">Belajar</p>
-        <a class="sec" href="../pelajari.html"><span class="d">Pelajari</span><span class="m">Pelajari</span></a>
-        <details class="more">
-          <summary>Lainnya</summary>
-          <div class="pop">
-            <a href="jadwal.html">Jadwal</a>
-            <a href="refleksi.html">Refleksi</a>
-            <a href="../pelajari.html">Pelajari</a>
-            <a href="../index.html">Website publik</a>
-          </div>
-        </details>
-      </nav>
-      <div class="side-foot">
-        <a class="btn ghost" href="../darurat.html">Butuh bantuan?</a>
-        <a href="../index.html">Kembali ke website publik</a>
-      </div>
-    </div>
-  </header>
-  <main id="isi">
-    <p class="crumb"><a href="hari-ini.html">Langkahku</a> › <a href="perasaanku.html">Perasaanku</a> › Tulis catatan</p>
-    <div>
-      <div class="card lav pagehead">
-        <div>
-          <h1>Catatan Kecilku</h1>
-          <p>Tulis perasaanmu, lihat perkembanganmu dari langkah ke langkah.</p>
-        </div>
-      </div>
-      <div class="cat">
-        <div>
-          <!-- Miller: 5 mood, 5 kategori. Nielsen #5: mood wajib, batas 500 karakter. -->
-          <form class="card" action="mailto:dwifortuna2403@gmail.com?subject=Catatan%20Little%20Steps" method="post" enctype="text/plain">
-            <h2>Tulis catatan baru</h2>
-            <p class="f" style="font-weight:700;margin:0 0 .4rem">Bagaimana perasaanmu hari ini?</p>
-            <div class="tabs moods">
-              <input type="radio" name="mood" id="m5" value="Senang" required>
-              <label for="m5" title="Senang">😄</label>
-              <div class="panel sage"><strong>Dipilih: 😄 Senang.</strong> Ingat apa yang membuat harimu baik.</div>
-              <input type="radio" name="mood" id="m4" value="Tenang">
-              <label for="m4" title="Tenang">🙂</label>
-              <div class="panel sage"><strong>Dipilih: 🙂 Tenang.</strong> Pertahankan kebiasaan yang membantu.</div>
-              <input type="radio" name="mood" id="m3" value="Biasa saja">
-              <label for="m3" title="Biasa saja">😐</label>
-              <div class="panel lav"><strong>Dipilih: 😐 Biasa saja.</strong> Tidak apa-apa. Coba satu hal kecil yang kamu suka.</div>
-              <input type="radio" name="mood" id="m2" value="Cemas">
-              <label for="m2" title="Cemas">😟</label>
-              <div class="panel sand"><strong>Dipilih: 😟 Cemas.</strong> Coba <a href="latihan-napas.html">latihan napas</a> dulu.</div>
-              <input type="radio" name="mood" id="m1" value="Sedih">
-              <label for="m1" title="Sedih">😢</label>
-              <div class="panel sand"><strong>Dipilih: 😢 Sedih.</strong> Bercerita ke orang tepercaya bisa membantu.</div>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../style.css?v=6">
+        <link rel="stylesheet" href="bg.css">
+        <title>Tulis catatan | Langkahku</title>
+    </head>
+    <body class="dash">
+        <a class="skip" href="#isi">Lewati ke konten</a>
+        <header>
+            <div class="bar">
+                <a class="brand" href="../index.html">Little Steps</a>
+                <span class="area-tag">Langkahku</span>
+                <nav aria-label="Menu Langkahku">
+                    <a href="hari-ini.html">
+                        <span class="d">Hari ini</span>
+                        <span class="m">Hari ini</span>
+                    </a>
+                    <p class="nav-h">Catat dan atur</p>
+                    <a href="perasaanku.html" aria-current="page">
+                        <span class="d">Perasaanku</span>
+                        <span class="m">Perasaan</span>
+                    </a>
+                    <a class="sec" href="jadwal.html">
+                        <span class="d">Jadwal</span>
+                        <span class="m">Jadwal</span>
+                    </a>
+                    <a class="sec" href="kebiasaan.html">
+                        <span class="d">Kebiasaan</span>
+                        <span class="m">Kebiasaan</span>
+                    </a>
+                    <p class="nav-h">Rawat diri</p>
+                    <a href="tenangkan-diri.html">
+                        <span class="d">Tenangkan diri</span>
+                        <span class="m">Tenang</span>
+                    </a>
+                    <a class="sec" href="refleksi.html">
+                        <span class="d">Refleksi</span>
+                        <span class="m">Refleksi</span>
+                    </a>
+                    <p class="nav-h">Belajar</p>
+                    <a class="sec" href="../pelajari.html">
+                        <span class="d">Pelajari</span>
+                        <span class="m">Pelajari</span>
+                    </a>
+                    <details class="more">
+                        <summary>Lainnya</summary>
+                        <div class="pop">
+                            <a href="jadwal.html">Jadwal</a>
+                            <a href="refleksi.html">Refleksi</a>
+                            <a href="../pelajari.html">Pelajari</a>
+                            <a href="../index.html">Website publik</a>
+                        </div>
+                    </details>
+                </nav>
+                <div class="side-foot">
+                    <a class="btn ghost" href="../darurat.html">Butuh bantuan?</a>
+                    <a href="../index.html">Kembali ke website publik</a>
+                </div>
             </div>
-            <label class="f" for="judul">Judul catatan</label>
-            <input type="text" id="judul" name="judul" placeholder="Misalnya: Jalan sore yang menenangkan" required>
-            <div class="row">
-              <div>
-                <label class="f" for="tgl">Tanggal</label>
-                <input type="date" id="tgl" name="tanggal">
-              </div>
-              <div>
-                <label class="f" for="kat">Kategori</label>
-                <select id="kat" name="kategori">
-                  <option>Perasaan</option>
-                  <option>Syukur</option>
-                  <option>Kuliah</option>
-                  <option>Pertemanan</option>
-                  <option>Kesehatan</option>
-                </select>
-              </div>
+        </header>
+        <main id="isi">
+            <p class="crumb"><a href="hari-ini.html">Langkahku</a> › <a href="perasaanku.html">Perasaanku</a> › Tulis catatan</p>
+            <div>
+                <div class="card lav pagehead">
+                    <div>
+                        <h1>Catatan Kecilku</h1>
+                        <p>Tulis perasaanmu, lihat perkembanganmu dari langkah ke langkah.</p>
+                    </div>
+                </div>
+                <div class="cat">
+                    <div>
+                        <!-- Miller: 5 mood, 5 kategori. Nielsen #5: mood wajib, batas 500 karakter. -->
+                        <form class="card" action="mailto:dwifortuna2403@gmail.com?subject=Catatan%20Little%20Steps" method="post" enctype="text/plain">
+                            <h2>Tulis catatan baru</h2>
+                            <p class="f" style="font-weight:700;margin:0 0 .4rem">Bagaimana perasaanmu hari ini?</p>
+                            <div class="tabs moods">
+                                <input type="radio" name="mood" id="m5" value="Senang" required="">
+                                <label for="m5" title="Senang">😄</label>
+                                <div class="panel sage"><strong>Dipilih: 😄 Senang.</strong> Ingat apa yang membuat harimu baik.</div>
+                                <input type="radio" name="mood" id="m4" value="Tenang">
+                                <label for="m4" title="Tenang">🙂</label>
+                                <div class="panel sage"><strong>Dipilih: 🙂 Tenang.</strong> Pertahankan kebiasaan yang membantu.</div>
+                                <input type="radio" name="mood" id="m3" value="Biasa saja">
+                                <label for="m3" title="Biasa saja">😐</label>
+                                <div class="panel lav"><strong>Dipilih: 😐 Biasa saja.</strong> Tidak apa-apa. Coba satu hal kecil yang kamu suka.</div>
+                                <input type="radio" name="mood" id="m2" value="Cemas">
+                                <label for="m2" title="Cemas">😟</label>
+                                <div class="panel sand"><strong>Dipilih: 😟 Cemas.</strong> Coba <a href="latihan-napas.html">latihan napas</a> dulu.</div>
+                                <input type="radio" name="mood" id="m1" value="Sedih">
+                                <label for="m1" title="Sedih">😢</label>
+                                <div class="panel sand"><strong>Dipilih: 😢 Sedih.</strong> Bercerita ke orang tepercaya bisa membantu.</div>
+                            </div>
+                            <label class="f" for="judul">Judul catatan</label>
+                            <input type="text" id="judul" name="judul" placeholder="Misalnya: Jalan sore yang menenangkan" required="">
+                            <div class="row">
+                                <div>
+                                    <label class="f" for="tgl">Tanggal</label>
+                                    <input type="date" id="tgl" name="tanggal">
+                                </div>
+                                <div>
+                                    <label class="f" for="kat">Kategori</label>
+                                    <select id="kat" name="kategori">
+                                        <option>Perasaan</option>
+                                        <option>Syukur</option>
+                                        <option>Kuliah</option>
+                                        <option>Pertemanan</option>
+                                        <option>Kesehatan</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <label class="f" for="cerita">Ceritakan harimu</label>
+                            <textarea id="cerita" name="cerita" rows="5" maxlength="500" placeholder="Apa yang kamu rasakan? Apa langkah kecil yang sudah kamu lakukan?"></textarea>
+                            <p class="note" style="margin:.2rem 0 0;text-align:right">Maksimal 500 karakter</p>
+                            <div class="actions"><button class="btn ghost" type="reset">Bersihkan</button> <button class="btn lg" type="submit">Kirim ke Email</button></div>
+                            <p class="note">Pilih mood dulu sebelum mengirim. Tombol ini membuka aplikasi email di perangkatmu, tulisan tidak tersimpan di website.</p>
+                        </form>
+                        <div class="card history" style="margin-top:1.5rem">
+                            <h2>Riwayat catatan</h2>
+                            <p class="note">Contoh tampilan. Catatan barumu tidak muncul di sini karena website ini tidak menyimpan data.</p>
+                            <div class="tabs">
+                                <input type="radio" name="f" id="fa" checked="">
+                                <label for="fa">Semua</label>
+                                <input type="radio" name="f" id="fs">
+                                <label for="fs">😄 Senang</label>
+                                <input type="radio" name="f" id="fc">
+                                <label for="fc">😟 Cemas</label>
+                                <input type="radio" name="f" id="fd">
+                                <label for="fd">😢 Sedih</label>
+                            </div>
+                            <div class="entry senang">
+                                <span class="badge">Kesehatan</span>
+                                <div class="tools">😄<input type="checkbox" class="del" id="x1"><label for="x1" aria-label="Hapus catatan: Jalan sore">Hapus</label></div>
+                                <h3>Jalan sore 15 menit</h3>
+                                <p class="note">24 November 2026</p>
+                                <p>Setelah jalan, kepala terasa lebih ringan.</p>
+                            </div>
+                            <div class="entry cemas">
+                                <span class="badge">Kuliah</span>
+                                <div class="tools">😟<input type="checkbox" class="del" id="x2"><label for="x2" aria-label="Hapus catatan: Deadline proyek">Hapus</label></div>
+                                <h3>Deadline proyek menumpuk</h3>
+                                <p class="note">25 November 2026</p>
+                                <p>Terasa berat, tapi aku coba latihan napas 3 menit.</p>
+                            </div>
+                            <div class="entry sedih">
+                                <span class="badge">Pertemanan</span>
+                                <div class="tools">😢<input type="checkbox" class="del" id="x3"><label for="x3" aria-label="Hapus catatan: Rindu rumah">Hapus</label></div>
+                                <h3>Rindu rumah</h3>
+                                <p class="note">22 November 2026</p>
+                                <p>Aku telepon ibu, dan sedikit lebih lega.</p>
+                            </div>
+                            <div class="entry senang">
+                                <span class="badge">Syukur</span>
+                                <div class="tools">🙂<input type="checkbox" class="del" id="x4"><label for="x4" aria-label="Hapus catatan: Tiga hal">Hapus</label></div>
+                                <h3>Tiga hal yang kusyukuri</h3>
+                                <p class="note">23 November 2026</p>
+                                <p>Teh hangat, tugas selesai, teman yang menyapa.</p>
+                            </div>
+                            <p class="note">Ikon tempat sampah hanya simulasi. Kartu yang dihapus muncul lagi saat halaman dimuat ulang.</p>
+                        </div>
+                    </div>
+                    <aside class="side" aria-label="Info tambahan">
+                        <div class="card sage">
+                            <span class="num">3</span>
+                            <h3 style="margin-top:.5rem">SDGs 3: Kehidupan Sehat dan Sejahtera</h3>
+                            <p style="margin:.2rem 0 0">Mendukung kesehatan mental dan kesejahteraan untuk semua (target 3.4).</p>
+                        </div>
+                        <div class="card">
+                            <h3>Pertanyaan refleksi</h3>
+                            <ul class="refl">
+                                <li>Apa yang membuatku tenang hari ini?</li>
+                                <li>Langkah kecil apa yang sudah kulakukan?</li>
+                                <li>Apa yang terasa berat, dan siapa yang bisa kuajak bicara?</li>
+                                <li>Apa satu hal kecil untuk besok?</li>
+                            </ul>
+                        </div>
+                        <div class="card sand">
+                            <h3>Langkah kecil hari ini</h3>
+                            <p style="margin:.2rem 0 .8rem">Coba tarik napas selama 3 menit sebelum menulis.</p>
+                            <a class="btn" href="latihan-napas.html">Mulai napas</a>
+                        </div>
+                    </aside>
+                </div>
             </div>
-            <label class="f" for="cerita">Ceritakan harimu</label>
-            <textarea id="cerita" name="cerita" rows="5" maxlength="500" placeholder="Apa yang kamu rasakan? Apa langkah kecil yang sudah kamu lakukan?"></textarea>
-            <p class="note" style="margin:.2rem 0 0;text-align:right">Maksimal 500 karakter</p>
-            <div class="actions">
-              <button class="btn ghost" type="reset">Bersihkan</button>
-              <button class="btn lg" type="submit">Kirim ke Email</button>
-            </div>
-            <p class="note">Pilih mood dulu sebelum mengirim. Tombol ini membuka aplikasi email di perangkatmu, tulisan tidak tersimpan di website.</p>
-          </form>
-          <div class="card history" style="margin-top:1.5rem">
-            <h2>Riwayat catatan</h2>
-            <p class="note">Contoh tampilan. Catatan barumu tidak muncul di sini karena website ini tidak menyimpan data.</p>
-            <div class="tabs">
-              <input type="radio" name="f" id="fa" checked>
-              <label for="fa">Semua</label>
-              <input type="radio" name="f" id="fs">
-              <label for="fs">😄 Senang</label>
-              <input type="radio" name="f" id="fc">
-              <label for="fc">😟 Cemas</label>
-              <input type="radio" name="f" id="fd">
-              <label for="fd">😢 Sedih</label>
-            </div>
-            <div class="entry senang">
-              <span class="badge">Kesehatan</span>
-              <div class="tools">😄<input type="checkbox" class="del" id="x1"><label for="x1" aria-label="Hapus catatan: Jalan sore">Hapus</label></div>
-              <h3>Jalan sore 15 menit</h3>
-              <p class="note">24 November 2026</p>
-              <p>Setelah jalan, kepala terasa lebih ringan.</p>
-            </div>
-            <div class="entry cemas">
-              <span class="badge">Kuliah</span>
-              <div class="tools">😟<input type="checkbox" class="del" id="x2"><label for="x2" aria-label="Hapus catatan: Deadline proyek">Hapus</label></div>
-              <h3>Deadline proyek menumpuk</h3>
-              <p class="note">25 November 2026</p>
-              <p>Terasa berat, tapi aku coba latihan napas 3 menit.</p>
-            </div>
-            <div class="entry sedih">
-              <span class="badge">Pertemanan</span>
-              <div class="tools">😢<input type="checkbox" class="del" id="x3"><label for="x3" aria-label="Hapus catatan: Rindu rumah">Hapus</label></div>
-              <h3>Rindu rumah</h3>
-              <p class="note">22 November 2026</p>
-              <p>Aku telepon ibu, dan sedikit lebih lega.</p>
-            </div>
-            <div class="entry senang">
-              <span class="badge">Syukur</span>
-              <div class="tools">🙂<input type="checkbox" class="del" id="x4"><label for="x4" aria-label="Hapus catatan: Tiga hal">Hapus</label></div>
-              <h3>Tiga hal yang kusyukuri</h3>
-              <p class="note">23 November 2026</p>
-              <p>Teh hangat, tugas selesai, teman yang menyapa.</p>
-            </div>
-            <p class="note">Ikon tempat sampah hanya simulasi. Kartu yang dihapus muncul lagi saat halaman dimuat ulang.</p>
-          </div>
-        </div>
-        <aside class="side" aria-label="Info tambahan">
-          <div class="card sage">
-            <span class="num">3</span>
-            <h3 style="margin-top:.5rem">SDGs 3: Kehidupan Sehat dan Sejahtera</h3>
-            <p style="margin:.2rem 0 0">Mendukung kesehatan mental dan kesejahteraan untuk semua (target 3.4).</p>
-          </div>
-          <div class="card">
-            <h3>Pertanyaan refleksi</h3>
-            <ul class="refl">
-              <li>Apa yang membuatku tenang hari ini?</li>
-              <li>Langkah kecil apa yang sudah kulakukan?</li>
-              <li>Apa yang terasa berat, dan siapa yang bisa kuajak bicara?</li>
-              <li>Apa satu hal kecil untuk besok?</li>
-            </ul>
-          </div>
-          <div class="card sand">
-            <h3>Langkah kecil hari ini</h3>
-            <p style="margin:.2rem 0 .8rem">Coba tarik napas selama 3 menit sebelum menulis.</p>
-            <a class="btn" href="latihan-napas.html">Mulai napas</a>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </main>
-  <a class="sos" href="../darurat.html">Butuh bantuan?</a>
-  <footer>
-    <p>
-      <a href="../index.html">Ke website publik</a>
-      <a href="../kebijakan.html">Kebijakan &amp; penafian</a>
-    </p>
-    <p>Langkahku · Isi halaman ini berupa simulasi. Catatanmu tidak disimpan, kirim ke emailmu sendiri.</p>
-  </footer>
-</body>
+        </main>
+        <a class="sos" href="../darurat.html">Butuh bantuan?</a>
+        <footer>
+            <p><a href="../index.html">Ke website publik</a> <a href="../kebijakan.html">Kebijakan &amp; penafian</a></p>
+            <p>Langkahku · Isi halaman ini berupa simulasi. Catatanmu tidak disimpan, kirim ke emailmu sendiri.</p>
+        </footer>
+    </body>
 </html>
